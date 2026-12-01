@@ -1,11 +1,26 @@
-﻿target/
-data/
+﻿# Compilaciones Maven
+**/target/
+
+# Bases de datos H2 y fotografías
+**/data/
 *.mv.db
 *.trace.db
+*.lock.db
+
+# Configuraciones privadas
+.idea/
+.vscode/
+*.iml
 .env
 .env.*
+!.env.example
+
+# Firmas y credenciales
 *.jks
 *.keystore
-.idea/
-**/application.properties
-**/application-*.properties
+keystore.properties
+
+# Archivos temporales
+*.log
+*.tmp
+Thumbs.db
